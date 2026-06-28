@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICC | High Formalwear & Tailored Craftsmanship</title>
+    <meta name="description" content="Immerse in authentic luxury with ICC formal shirts. Meticulously engineered for singular moments. Discover Egyptian Giza cotton, 22-stitches-per-inch precision, and bespoke drape.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Sticky Top Trust Banner -->
+    <div class="trust-banner" id="trustBanner">
+        <div class="container trust-flex">
+            <span>✦ Complimentary Worldwide Express Shipping</span>
+            <span class="desktop-only">•</span>
+            <span>✦ Private Concierge Fitting Guarantee</span>
+            <span class="desktop-only">•</span>
+            <span>✦ Lifetime Seam & Finish Warranty</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">ICC</a>
+            <div class="nav-links">
+                <a href="#promise">The Promise</a>
+                <a href="#fabric-quiz">Fabric & Fit Finder</a>
+                <a href="#lookbook">Lookbook</a>
+                <a href="#craftsmanship">Craftsmanship</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#pricing">Collection</a>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-outline" id="openFitModalNav">Book a Fit Session</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="badge-tag">HAND-FINISHED IN FLORENCE & ZÜRICH</div>
+            <h1 class="hero-headline">The Art of Singular Elegance</h1>
+            <p class="hero-subheadline">Architectural precision meets unmatched tactile luxury. Formally engineered shirts designed for high-stakes presence and effortless comfort.</p>
+            
+            <div class="hero-cta-group">
+                <a href="#pricing" class="btn btn-primary">Explore ICC Shirts</a>
+                <button class="btn btn-glass" id="openFitModalHero">Book a Fit Session</button>
+            </div>
+
+            <p class="hero-immersive-line">“Made for the moments that don’t repeat.”</p>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to Discover</span>
+            <div class="line"></div>
+        </div>
+    </header>
+
+    <!-- The ICC Promise -->
+    <section class="section promise-section" id="promise">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">UNCOMPROMISING STANDARDS</span>
+                <h2>The ICC Tri-Core Promise</h2>
+                <p>Every garment is an exercise in restraint, structural durability, and sensory indulgence.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="promise-card">
+                    <div class="card-num">01</div>
+                    <h3>Fit Perfection</h3>
+                    <p>An anatomical silhouette designed to align with natural posture. Zero excess fabric around the torso, offering uninhibited arm motion without untucking.</p>
+                    <ul class="promise-list">
+                        <li>Laser-measured shoulder pitch</li>
+                        <li>Contoured armhole ergonomics</li>
+                    </ul>
+                </div>
+
+                <div class="promise-card highlight">
+                    <div class="card-num">02</div>
+                    <h3>Fabric Luxury</h3>
+                    <p>Woven exclusively from long-staple Egyptian Giza 87 cotton and Italian silk blends. Exceptional breathability, natural luster, and a silk-like fluid drape.</p>
+                    <ul class="promise-list">
+                        <li>2-ply 140s & 180s yarn count</li>
+                        <li>Self-regulating thermal weave</li>
+                    </ul>
+                </div>
+
+                <div class="promise-card">
+                    <div class="card-num">03</div>
+                    <h3>Craft Detail</h3>
+                    <p>Precision single-needle stitching at an industry-leading 22 stitches per inch. Australian mother-of-pearl buttons cross-stitched with reinforced shanks.</p>
+                    <ul class="promise-list">
+                        <li>Floating interlining collars</li>
+                        <li>Hand-bound French seams</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Fabric & Fit Selector -->
+    <section class="section quiz-section" id="fabric-quiz">
+        <div class="container">
+            <div class="quiz-wrapper">
+                <div class="quiz-intro">
+                    <span class="subtitle">PERSONALIZED MATRICES</span>
+                    <h2>Interactive Fabric & Fit Selector</h2>
+                    <p>Answer 4 quick questions to unlock your bespoke textile formulation and collar architecture recommendation.</p>
+                    <div class="quiz-progress-bar">
+                        <div class="progress-fill" id="quizProgress"></div>
+                    </div>
+                </div>
+
+                <div class="quiz-card" id="quizContainer">
+                    <!-- Question Step Container -->
+                    <div id="quizStepContent">
+                        <!-- Step contents populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook Gallery -->
+    <section class="section lookbook-section" id="lookbook">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">EDITORIAL CURATION</span>
+                <h2>The Signature Lookbook</h2>
+                <p>Explore our seasonal gallery of masterwork formal shirts. Tap any item to reveal tactile specifications and occasion styling.</p>
+            </div>
+
+            <div class="lookbook-grid" id="lookbookGrid">
+                <!-- 8 Detailed Items Populated by JS for maximum interactivity -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Craftsmanship Story -->
+    <section class="section story-section" id="craftsmanship">
+        <div class="container grid-2">
+            <div class="story-content">
+                <span class="subtitle">BRAND MANIFESTO</span>
+                <h2>Quiet Confidence. Engineered Excellence.</h2>
+                <p class="manifesto-p">At ICC, we believe true formalwear does not shout for attention; it commands room through quiet, flawless posture. In an era of disposable fashion, we stand firm in our devotion to architectural tailoring and artisanal integrity.</p>
+                <p class="manifesto-p">Each ICC shirt undergoes 38 distinct hand-operations in our atelier. From the exact balance of the collar roll to the weighted drape of the cuff, we refine every millimeter until the garment becomes a seamless extension of the wearer.</p>
+                
+                <div class="proof-grid">
+                    <div class="proof-item">
+                        <span class="proof-val">22</span>
+                        <span class="proof-lbl">Stitches Per Inch for smooth, tear-resistant seams</span>
+                    </div>
+                    <div class="proof-item">
+                        <span class="proof-val">100%</span>
+                        <span class="proof-lbl">Egyptian Giza 87 extra-long staple organic cotton</span>
+                    </div>
+                    <div class="proof-item">
+                        <span class="proof-val">Floating</span>
+                        <span class="proof-lbl">German canvas interlining for permanent collar roll</span>
+                    </div>
+                    <div class="proof-item">
+                        <span class="proof-val">MOP</span>
+                        <span class="proof-lbl">4mm thick Australian Mother-of-Pearl shank buttons</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-visual">
+                <div class="visual-card">
+                    <div class="visual-inner">
+                        <div class="macro-badge">ATELIER DETAIL</div>
+                        <h3>Single-Needle French Seams</h3>
+                        <p>Our artisans utilize hand-turned French seams measuring just 3mm in width. This eliminates interior raw edges, preventing skin friction and ensuring the shirt lays completely flat against your suit canvas.</p>
+                        <div class="quote-box">
+                            “The mark of true luxury is hidden where only the wearer knows it exists.”
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof & Reviews -->
+    <section class="section reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">VERIFIED FEEDBACK</span>
+                <h2>Worn by Leaders, Curators & Connoisseurs</h2>
+                <p>Real experiences from gentlemen who demand perfection in boardroom and black-tie settings alike.</p>
+            </div>
+
+            <div class="reviews-grid" id="reviewsGrid">
+                <!-- 6 Detailed Reviews loaded by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Flagship Shirts Store Section (Direct Purchasing & Selection) -->
+    <section class="section shop-section" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">FLAGSHIP COLLECTION</span>
+                <h2>Acquire ICC Masterwork Shirts</h2>
+                <p>Select your architectural silhouette, collar style, and custom monogramming. Hand-finished and dispatched directly from our atelier.</p>
+            </div>
+
+            <!-- Product Cards Grid -->
+            <div class="product-grid" id="productGrid">
+                <!-- Populated dynamically by script.js -->
+            </div>
+
+            <!-- Value Highlights Banner -->
+            <div class="pricing-card" style="margin-top: 4rem;">
+                <div class="value-grid">
+                    <div class="value-item">
+                        <div class="value-icon">✦</div>
+                        <h4>Complimentary Monogramming</h4>
+                        <p>Precision tonal initials hand-stitched on the left cuff or rib structure.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">🛡️</div>
+                        <h4>Bespoke Alteration Guarantee</h4>
+                        <p>We credit up to $50 toward local master tailoring adjustments for your first order.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">📦</div>
+                        <h4>Atelier Travel Garment Case</h4>
+                        <p>Shipped in a custom breathable linen shirt sleeve with cedar hanger stays.</p>
+                    </div>
+                    <div class="value-item">
+                        <div class="value-icon">↺</div>
+                        <h4>60-Day Concierge Returns</h4>
+                        <p>Unwashed, unaltered garments enjoy complimentary return pickup anywhere globally.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="subtitle">LUXURY INQUIRIES</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know regarding fabric care, custom fits, and global delivery.</p>
+            </div>
+
+            <div class="faq-accordion" id="faqAccordion">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 10-Minute Luxury Experience Footer CTA -->
+    <section class="section preference-cta-section">
+        <div class="container text-center">
+            <div class="pref-card">
+                <span class="subtitle">PERSONALIZED CONCIERGE</span>
+                <h2>Complete Your ICC Preference Profile</h2>
+                <p>Save your measurements, preferred collar structures, and textile weights to receive private invitations to small-batch cloth releases and early private access.</p>
+                
+                <button class="btn btn-gold btn-large" id="openPrefModalFooter">Build Preference Profile & Unlock VIP Drop</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container grid-4">
+            <div class="footer-col brand-col">
+                <a href="#" class="brand-logo">ICC</a>
+                <p>High Formalwear & Architectural Tailoring. Crafted for the moments that don't repeat.</p>
+                <div class="copyright">© 2026 ICC Atelier S.A. All rights reserved.</div>
+            </div>
+            <div class="footer-col">
+                <h4>Collections</h4>
+                <ul>
+                    <li><a href="#lookbook">The Black-Tie Royal</a></li>
+                    <li><a href="#lookbook">Boardroom Sovereign</a></li>
+                    <li><a href="#lookbook">Summer Riviera Linen-Silk</a></li>
+                    <li><a href="#lookbook">The Tuxedo Formal</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Atelier Concierge</h4>
+                <ul>
+                    <li><a href="#promise">Fit Guarantee</a></li>
+                    <li><a href="#faq">Fabric Care Guide</a></li>
+                    <li><a href="#trustBanner">Worldwide Express</a></li>
+                    <li><a href="#faq">Private Bespoke Appointments</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Private Club</h4>
+                <p class="small-text">Subscribe for invitation-only trunk show schedules and rare mill access.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your private email" id="newsletterEmail">
+                    <button class="btn btn-outline" onclick="alert('Thank you for requesting private access. Our concierge will be in touch.')">Join</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Bottom Mobile & Scroll CTA -->
+    <div class="sticky-cta-bar" id="stickyCtaBar">
+        <div class="container sticky-flex">
+            <div class="sticky-info">
+                <strong>ICC Formal Collection</strong>
+                <span>Swiss-Engineered • 22 SPI Stitching</span>
+            </div>
+            <div class="sticky-actions">
+                <button class="btn btn-sm btn-outline" onclick="document.getElementById('fabric-quiz').scrollIntoView({behavior:'smooth'})">Take Fabric Quiz</button>
+                <button class="btn btn-sm btn-primary" id="openPrefModalSticky">Save Preferences</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 1: Preference Profile Modal -->
+    <div class="modal-backdrop" id="prefModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closePrefModal">&times;</button>
+            <div class="modal-header">
+                <span class="subtitle">ICC CONCIERGE</span>
+                <h2>Your Bespoke Preference Profile</h2>
+                <p>Complete your profile to save your tailored sizing, collar preferences, and receive an exclusive $40 welcome credit towards your first shirt order.</p>
+            </div>
+            <form id="prefForm" class="modal-body" onsubmit="event.preventDefault(); handlePrefSubmit();">
+                <div class="form-group">
+                    <label for="prefName">Full Name</label>
+                    <input type="text" id="prefName" placeholder="e.g. Lord Julian Vance" required>
+                </div>
+                <div class="form-group">
+                    <label for="prefEmail">Private Email</label>
+                    <input type="email" id="prefEmail" placeholder="julian@vancecapital.com" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="prefCollar">Collar Size</label>
+                        <select id="prefCollar">
+                            <option>15.0 in (38 cm)</option>
+                            <option selected>15.5 in (39 cm)</option>
+                            <option>16.0 in (41 cm)</option>
+                            <option>16.5 in (42 cm)</option>
+                            <option>17.0 in (43 cm)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="prefFit">Fit Style</label>
+                        <select id="prefFit">
+                            <option>Tapered Slim Fit</option>
+                            <option selected>Contemporary Tailored Fit</option>
+                            <option>Classic Formal Fit</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Primary Occasion Focus</label>
+                    <div class="radio-pills">
+                        <label><input type="radio" name="occ" value="Boardroom" checked> Boardroom / Corporate</label>
+                        <label><input type="radio" name="occ" value="Galas"> Galas & Black-Tie</label>
+                        <label><input type="radio" name="occ" value="Weddings"> Milestone Celebrations</label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Save Profile & Unlock VIP Early Access</button>
+            </form>
+            <div id="prefSuccess" class="modal-success hidden">
+                <div class="success-icon">✦</div>
+                <h3>Preferences Authenticated</h3>
+                <p>Your profile is registered under ID: <strong id="userProfileId">#ICC-9842</strong>.</p>
+                <p class="highlight-text">Your $40 Atelier credit <strong>[VIP-PRIVILEGE-40]</strong> has been applied to your session. An executive concierge will review your preferences shortly.</p>
+                <button class="btn btn-outline" onclick="closePrefModalFunc()">Return to Gallery</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Lookbook Item Details Modal -->
+    <div class="modal-backdrop" id="lookbookModal">
+        <div class="modal-card modal-large">
+            <button class="modal-close" id="closeLookbookModal">&times;</button>
+            <div class="modal-body grid-2" id="lookbookModalContent">
+                <!-- Content injected via JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: Fit Session Booking Modal -->
+    <div class="modal-backdrop" id="fitModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closeFitModal">&times;</button>
+            <div class="modal-header">
+                <span class="subtitle">VIRTUAL OR ATELIER</span>
+                <h2>Book a Private Fit Session</h2>
+                <p>Meet 1-on-1 with an ICC Master Tailor via HD video or at our Zurich showroom to capture 18 anatomical measurements.</p>
+            </div>
+            <form class="modal-body" onsubmit="event.preventDefault(); alert('Appointment requested! Our concierge team will send calendar invitations shortly.'); closeFitModalFunc();">
+                <div class="form-group">
+                    <label>Select Preferred Experience</label>
+                    <select>
+                        <option>Virtual HD Consultation (Global)</option>
+                        <option>Zurich Flagship Atelier</option>
+                        <option>Florence Workshop Session</option>
+                        <option>Private Residence Visit (VIP Concierge)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Direct Contact Phone / WhatsApp</label>
+                    <input type="tel" placeholder="+1 (555) 019-2834" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Confirm Appointment Request</button>
+            </form>
+        </div>
+    <!-- MODAL 4: Product Checkout / Order Configuration Modal -->
+    <div class="modal-backdrop" id="buyModal">
+        <div class="modal-card">
+            <button class="modal-close" id="closeBuyModal">&times;</button>
+            <div class="modal-header">
+                <span class="subtitle" id="buyModalSubtitle">ATELIER ACQUISITION</span>
+                <h2 id="buyModalTitle">Acquire ICC Shirt</h2>
+                <p id="buyModalPrice" style="color:var(--gold); font-family:var(--font-serif); font-size:1.8rem; margin-top:0.3rem;"></p>
+            </div>
+            <form id="buyForm" class="modal-body" onsubmit="event.preventDefault(); handleBuySubmit();">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="buyCollar">Collar Size</label>
+                        <select id="buyCollar">
+                            <option>15.0 in / 38 cm</option>
+                            <option selected>15.5 in / 39 cm</option>
+                            <option>16.0 in / 41 cm</option>
+                            <option>16.5 in / 42 cm</option>
+                            <option>17.0 in / 43 cm</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="buySleeve">Sleeve Length</label>
+                        <select id="buySleeve">
+                            <option>33 in (Standard)</option>
+                            <option selected>34 in (Regular)</option>
+                            <option>35 in (Long)</option>
+                            <option>36 in (Extra Long)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="buyFit">Silhouette Fit</label>
+                    <select id="buyFit">
+                        <option>Tapered Slim Fit</option>
+                        <option selected>Contemporary Tailored Fit</option>
+                        <option>Classic Executive Fit</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="buyMonogram">Complimentary Monogramming (Optional)</label>
+                    <input type="text" id="buyMonogram" placeholder="e.g. J.V. (Up to 3 initials)" maxlength="4">
+                </div>
+
+                <div class="form-group">
+                    <label for="buyEmail">Delivery Email</label>
+                    <input type="email" id="buyEmail" placeholder="julian@vancecapital.com" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Proceed to Atelier Checkout</button>
+            </form>
+            <div id="buySuccess" class="modal-success hidden">
+                <div class="success-icon">✦</div>
+                <h3>Order Reservation Confirmed</h3>
+                <p>Your garment configuration has been locked under Order Ref: <strong id="buyOrderRef">#ICC-ORD-7741</strong>.</p>
+                <p class="highlight-text">Our atelier master tailor is preparing your fabric selection. A private express payment link and measurement guide have been dispatched to your email.</p>
+                <button class="btn btn-outline" onclick="closeBuyModalFunc()">Return to Store</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
