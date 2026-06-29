@@ -99,7 +99,7 @@ function renderQuizResults(container) {
         <div class="quiz-result-box">
             <span class="rec-badge">BESPOKE MATCH GENERATED</span>
             <h3 style="font-size:2.2rem; margin-bottom:1rem; color:#fff;">Your Match: ${recCategory}</h3>
-            <p style="color:var(--text-dim); max-width:600px; margin:0 auto;">Based on your choices, our algorithm recommends ICC 2-Ply 140s Egyptian Giza weave with hand-stitched floating canvas.</p>
+            <p style="color:var(--text-dim); max-width:600px; margin:0 auto;">Based on your choices, our algorithm recommends Ink & Cotton Club 2-Ply 140s Egyptian Giza weave with hand-stitched floating canvas.</p>
             
             <div class="feel-notes-card">
                 <h4>ESTIMATED TACTILE FEEL NOTES</h4>
@@ -330,13 +330,13 @@ function renderReviews() {
 
 // 4. FAQ ACCORDION DATA
 const faqItems = [
-    { q: "How does ICC guarantee a bespoke fit online?", a: "We utilize our proprietary 4-point anatomical sizing matrix combined with laser-measured shoulder pitches. Additionally, every first order includes our $50 Bespoke Alteration Guarantee so your local tailor can fine-tune your fit if required." },
+    { q: "How does Ink & Cotton Club guarantee a bespoke fit online?", a: "We utilize our proprietary 4-point anatomical sizing matrix combined with laser-measured shoulder pitches. Additionally, every first order includes our $50 Bespoke Alteration Guarantee so your local tailor can fine-tune your fit if required." },
     { q: "What makes Egyptian Giza 87 cotton superior?", a: "Giza 87 is grown exclusively in the fertile Nile Delta. Its extra-long staple fibers produce smooth, strong yarns that resist pilling and gain natural softness with each wash without losing structural crispness." },
-    { q: "What is the significance of 22 Stitches Per Inch (SPI)?", a: "Standard luxury shirts use 14–16 stitches per inch. ICC employs 22 SPI using superfine silk-blend threads. This creates almost invisible, ultra-durable seams that lay completely flat against your suit canvas." },
-    { q: "How should I care for and launder my ICC shirt?", a: "We recommend gentle machine washing at 30°C using mild organic detergent, followed by line drying on a shaped cedar hanger. Iron while slightly damp on medium-high heat for an effortless mirror-smooth finish." },
+    { q: "What is the significance of 22 Stitches Per Inch (SPI)?", a: "Standard luxury shirts use 14–16 stitches per inch. Ink & Cotton Club employs 22 SPI using superfine silk-blend threads. This creates almost invisible, ultra-durable seams that lay completely flat against your suit canvas." },
+    { q: "How should I care for and launder my Ink & Cotton Club shirt?", a: "We recommend gentle machine washing at 30°C using mild organic detergent, followed by line drying on a shaped cedar hanger. Iron while slightly damp on medium-high heat for an effortless mirror-smooth finish." },
     { q: "What is your global delivery timeline?", a: "All orders are dispatched from our Zurich distribution hub via complimentary DHL Express courier service. Delivery takes 2–3 business days to North America and Europe, and 3–4 business days worldwide." },
     { q: "What is your concierge return policy?", a: "We offer 60 days of complimentary concierge returns. If your shirt is unworn and unaltered, contact our concierge and we will arrange a white-glove courier pickup from your home or office at zero expense." },
-    { q: "Can I customize monogramming and collar stays?", a: "Yes. Every ICC shirt includes complimentary tonal hand-embroidered monogramming on the left cuff or rib cage, as well as solid brass removable collar stays." }
+    { q: "Can I customize monogramming and collar stays?", a: "Yes. Every Ink & Cotton Club shirt includes complimentary tonal hand-embroidered monogramming on the left cuff or rib cage, as well as solid brass removable collar stays." }
 ];
 
 function renderFAQ() {
@@ -507,6 +507,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderProducts();
     
     // Modal trigger buttons
+    document.getElementById('openFitModalBrand')?.addEventListener('click', openFitModalFunc);
     document.getElementById('openFitModalNav')?.addEventListener('click', openFitModalFunc);
     document.getElementById('openFitModalHero')?.addEventListener('click', openFitModalFunc);
     document.getElementById('openPrefModalPricing')?.addEventListener('click', openPrefModalFunc);
